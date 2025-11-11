@@ -1,0 +1,299 @@
+.main {
+  min-height: 100vh;
+  padding: 5rem 7vw 4rem;
+  background: radial-gradient(
+    circle at top,
+    #0b1022 0%,
+    #02040a 45%,
+    #000000 100%
+  );
+  color: var(--color-text-main);
+  display: flex;
+  flex-direction: column;
+  gap: 3.2rem;
+}
+
+/* HERO */
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.9fr) minmax(260px, 1.3fr);
+  gap: 2.2rem;
+  align-items: center;
+}
+
+.heroContent {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.3rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid var(--color-primary-soft);
+  background: rgba(3, 10, 22, 0.96);
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-primary-400);
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(2.1rem, 3.1vw, 2.5rem);
+  font-weight: 600;
+}
+
+.subtitle {
+  margin: 0;
+  font-size: 0.94rem;
+  color: var(--color-text-soft);
+}
+
+.heroVisual {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.heroImageWrapper {
+  position: relative;
+  width: 100%;
+  max-width: 320px;
+  height: 190px;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1px solid var(--color-border-soft);
+  background: #02040a;
+  box-shadow: 0 18px 52px rgba(0, 0, 0, 0.95);
+}
+
+.heroImage {
+  object-fit: cover;
+}
+
+/* SECCIONES GENERALES */
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+}
+
+.sectionHeader {
+  max-width: 640px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.sectionHeader h2 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.sectionHeader p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--color-text-soft);
+}
+
+/* IA GRID */
+
+.iaGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.iaCard {
+  padding: 0.9rem 0.9rem;
+  border-radius: 18px;
+  background: var(--color-bg-soft);
+  border: 1px solid var(--color-border-soft);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.9);
+  font-size: 0.8rem;
+  color: var(--color-text-soft);
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  transition: all var(--transition-fast);
+}
+
+.iaCard h3 {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--color-primary-400);
+}
+
+.iaCard p {
+  margin: 0;
+}
+
+.iaCard:hover {
+  transform: translateY(-3px);
+  border-color: var(--color-primary-soft);
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 1);
+}
+
+/* DATA LAYOUT */
+
+.dataLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(220px, 1.1fr);
+  gap: 1.4rem;
+  align-items: stretch;
+}
+
+.dataCol {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.dataCard {
+  padding: 0.9rem 0.9rem;
+  border-radius: 18px;
+  background: var(--color-bg-soft);
+  border: 1px solid var(--color-border-soft);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.9);
+  font-size: 0.8rem;
+  color: var(--color-text-soft);
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.dataCard h3 {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--color-primary-400);
+}
+
+.dataVisual {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.dataImageWrapper {
+  position: relative;
+  width: 100%;
+  height: 150px;
+  max-width: 320px;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid var(--color-border-soft);
+  background: #02040a;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.95);
+}
+
+.dataImage {
+  object-fit: cover;
+}
+
+/* MINI BAND */
+
+.band {
+  padding: 0.7rem 1rem;
+  border-radius: 18px;
+  background: radial-gradient(
+    circle at left,
+    rgba(79, 209, 255, 0.12),
+    #02040a
+  );
+  border: 1px solid var(--color-primary-soft);
+  box-shadow: 0 18px 52px rgba(0, 0, 0, 0.95);
+  font-size: 0.8rem;
+  color: var(--color-text-soft);
+  max-width: 860px;
+}
+
+/* CTA FINAL */
+
+.ctaSection {
+  display: flex;
+  justify-content: center;
+}
+
+.ctaCard {
+  width: 100%;
+  max-width: 780px;
+  padding: 1.5rem 1.4rem;
+  border-radius: 22px;
+  background: var(--color-bg-soft);
+  border: 1px solid var(--color-primary-soft);
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.95);
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.ctaCard h2 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.ctaCard p {
+  margin: 0;
+  font-size: 0.83rem;
+  color: var(--color-text-soft);
+}
+
+.ctaBtn {
+  margin-top: 0.6rem;
+  align-self: flex-start;
+  padding: 0.7rem 1.4rem;
+  border-radius: 999px;
+  font-size: 0.86rem;
+  font-weight: 500;
+  text-decoration: none;
+  background: var(--color-primary-500);
+  color: white;
+  box-shadow: 0 16px 48px rgba(79, 209, 255, 0.4);
+  transition: all var(--transition-fast);
+}
+
+.ctaBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 22px 60px rgba(79, 209, 255, 0.5);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 960px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .heroVisual {
+    justify-content: flex-start;
+  }
+
+  .dataLayout {
+    grid-template-columns: 1fr;
+  }
+
+  .dataVisual {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 840px) {
+  .iaGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .main {
+    padding: 4.2rem 6vw 3.2rem;
+    gap: 2.6rem;
+  }
+
+  .band {
+    max-width: 100%;
+  }
+}

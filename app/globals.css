@@ -1,0 +1,80 @@
+:root {
+  --background: #011c26;
+  --foreground: #ededed;
+}
+
+:root,
+:host {
+  /* 👇 aquí pisas el valor que trae Tailwind */
+  --spacing: 0; /* o el valor que quieras usar */
+  --text-7xl: 4.5rem;
+  --text-7xl--line-height: 1;
+  --radius-xl: 0.75rem;
+  --default-font-family: var(--font-geist-sans);
+  --default-mono-font-family: var(--font-geist-mono);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #011c26;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, -apple-system,
+    BlinkMacSystemFont, -system-ui, sans-serif;
+  width: 100%;
+}
+/* Reset básico */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Evitar scroll horizontal y usar todo el ancho */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden; /* bloquea mover la página a los lados */
+  background: #020817; /* fondo oscuro full */
+  color: #e5e5e5;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+    -system-ui, sans-serif;
+}
+
+/* El contenedor principal ocupa siempre el ancho */
+body > div,
+#__next,
+main {
+  width: 100%;
+  max-width: 100%;
+  min-height: 100vh;
+}
+
+/* Secciones a ancho completo (el fondo cubre todo) */
+section {
+  width: 100%;
+}
+
+/* Evitar que algo se salga */
+img,
+video,
+canvas {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
