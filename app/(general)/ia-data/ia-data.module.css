@@ -250,7 +250,7 @@
   font-size: 0.86rem;
   font-weight: 500;
   text-decoration: none;
-  background: var(--color-primary-500);
+  background: rgb(79, 209, 255);
   color: white;
   box-shadow: 0 16px 48px rgba(79, 209, 255, 0.4);
   transition: all var(--transition-fast);

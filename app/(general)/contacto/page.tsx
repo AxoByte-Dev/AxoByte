@@ -34,7 +34,6 @@ export default function ContactPage() {
             <h3>Datos de contacto directo</h3>
             <div className={styles.infoBlock}>
               <span className={styles.label}>Correos</span>
-              <a href="mailto:info@axobyte.com">info@axobyte.com</a>
               <a href="mailto:edgar_rebolledo@axobyte.com">
                 edgar_rebolledo@axobyte.com
               </a>

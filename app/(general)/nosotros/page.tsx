@@ -167,9 +167,8 @@ export default function NosotrosPage() {
             <h3 className={styles.ceoName}>Edgar Rebolledo</h3>
             <p className={styles.ceoRole}>Co-Founder & CEO Operaciones</p>
             <p className={styles.ceoText}>
-              Encargado de conectar la estrategia del cliente con la ejecución
-              técnica, asegurando claridad, tiempos realistas y acompañamiento
-              cercano.
+              Encargado analisis de datos, modelos AI, manejo de los modelos
+              para chatbots AI
             </p>
             <div className={styles.ceoLinks}>
               <a

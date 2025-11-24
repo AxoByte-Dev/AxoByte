@@ -28,7 +28,6 @@ export default function Footer() {
           <h4>Contacto</h4>
           <div className={styles.block}>
             <span className={styles.label}>Correos</span>
-            <a href="mailto:info@axobyte.com">info@axobyte.com</a>
             <a href="mailto:edgar_rebolledo@axobyte.com">
               edgar_rebolledo@axobyte.com
             </a>
@@ -51,13 +50,16 @@ export default function Footer() {
             y lanzamientos.
           </p>
           <div className={styles.socialIcons}>
-            <a href="#" aria-label="LinkedIn AxoByte">
-              IN
-            </a>
-            <a href="#" aria-label="GitHub AxoByte">
+            <a
+              href="https://github.com/AxoByte-Dev"
+              aria-label="GitHub AxoByte"
+            >
               GH
             </a>
-            <a href="#" aria-label="Instagram AxoByte">
+            <a
+              href="https://www.instagram.com/axo.byte/?utm_source=ig_web_button_share_sheet"
+              aria-label="Instagram AxoByte"
+            >
               IG
             </a>
           </div>
